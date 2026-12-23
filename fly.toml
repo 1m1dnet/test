@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for test-va3ilw on 2026-12-20T17:39:47Z
+# fly.toml app configuration file generated for test-4uch7a on 2026-12-23T12:22:08Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'test-va3ilw'
+app = 'test-4uch7a'
 primary_region = 'iad'
 
 [build]
